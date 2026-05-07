@@ -1,0 +1,22 @@
+name: modbus-master
+arch: amd64
+platform: linux
+version: 0.1.0
+section: default
+priority: optional
+maintainer: "Ilya Shelavin <ilya@example.com>"
+description: |
+  Cross-platform Qt desktop app for Modbus monitoring
+  with raw/decoded logs and offline message cache.
+homepage: "https://example.local/modbus-master"
+license: "MIT"
+contents:
+  - src: ./dist/linux/bin/ModbusMaster
+    dst: /usr/local/bin/ModbusMaster
+rpm:
+  group: Applications/Engineering
+deb:
+  depends:
+    - libqt6core6
+    - libqt6widgets6
+    - libqt6serialbus6
